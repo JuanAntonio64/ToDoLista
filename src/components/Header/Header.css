@@ -1,0 +1,72 @@
+.app-header{
+  width:100%;
+  background:white;
+  border-bottom:1px solid #e5e7eb;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-wrapper{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.app-logo{
+  font-size:24px;
+  font-weight:700;
+  color:#1f2937;
+  margin:0;
+}
+
+/* botones */
+
+.header-right{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.header-btn{
+  padding:8px 14px;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+  background:#f9fafb;
+  cursor:pointer;
+  font-size:14px;
+  transition:all .2s;
+}
+
+.header-btn:hover{
+  background:#f3f4f6;
+}
+
+/* estado activo */
+
+.header-btn.active{
+  background:#111827;
+  color:white;
+  border-color:#111827;
+}
+
+/* boton principal */
+
+.header-add-btn{
+  padding:9px 16px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  font-size:14px;
+  cursor:pointer;
+  transition:all .2s;
+}
+
+.header-add-btn:hover{
+  background:#1d4ed8;
+}

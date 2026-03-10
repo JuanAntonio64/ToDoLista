@@ -1,0 +1,47 @@
+.todo-card{
+  width:280px;
+  height:160px;
+  padding:16px;
+  border-radius:10px;
+  background:white;
+  border:1px solid #ddd;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:10px;
+  cursor:pointer;
+  overflow:hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.todo-card:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.todo-left {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo-title-card{
+  font-size:18px;
+  font-weight:bold;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+}
+
+.todo-description-card{
+  font-size:14px;
+  overflow:hidden;
+  display:-webkit-box;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+}
